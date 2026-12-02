@@ -2,8 +2,6 @@
 
 A CRUD app in **Laravel 9** for managing student records with photo uploads.
 
-> Learning project from 2022, kept public as part of my Laravel history. For my current work, see [TaskEz](https://github.com/im-sqtch/taskez) and my [profile](https://github.com/im-sqtch).
-
 ## What it does
 
 - Create, list, edit and delete students (name, email, photo)
